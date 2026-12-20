@@ -10,15 +10,14 @@ To write a Python program that defines a **lambda function** which takes two arg
 
 ## 🧾 Program
 ```
-a=int(input())
-b=int(input())
-c=int(input())
-f=a+b+c
-print(f)
+a=int(input()) 
+b=int(input()) 
+f=lambda a,b: a+b 
+print(f(a,b))
 ```
 
 ## Output
-<img width="1234" height="367" alt="442715095-33f53250-0661-4037-9871-8dcc32832f33" src="https://github.com/user-attachments/assets/3717d514-957c-4b6b-9a19-d80c96ef93be" />
+<img width="461" height="186" alt="image" src="https://github.com/user-attachments/assets/04a8e045-5fb3-4e07-beef-208f62e97d6e" />
 
 ## Result
 Thus, the python program was executed successfully.
